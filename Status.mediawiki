@@ -3,14 +3,14 @@ The libstdc++ pretty printers will be used to measure the status of this project
 Currently, either type summaries work or synthetic child providers work, but they do not work together. This is due to a bug in LLDB. The status information below assumes that this bug does not exist. A status of "Match" means that the behavior of the pretty printer in LLDB matches that in GDB. 
 
 * '''std::bitset''' - Match
-* '''bitvec''' - Incorrect value displayed. Likely GALA issue.
-* '''deque''' - Match
-* '''list''' - Match
-* '''map''' - Match
-* '''queue''' - Match
-* '''set''' - LLDB hangs when printing set values. Have investigate whether it is a GALA issue or an LLDB bug.
-* '''stack''' - Match
-* '''string''' - Match
-* '''tuple''' - Display some of the tuple elements wrongly. Have to investigate.
-* '''unique_ptr''' - Match
-* '''vector''' - Match
+* '''std::bitvec''' - Incorrect value displayed. Likely GALA issue.
+* '''std::deque''' - Match
+* '''std::list''' - Match
+* '''std::map''' - Match
+* '''std::queue''' - Match
+* '''std::set''' - LLDB hangs when printing set values. Have investigate whether it is a GALA issue or an LLDB bug.
+* '''std::stack''' - Match
+* '''std::string''' - Match
+* '''std::tuple''' - Display some of the tuple elements wrongly. Have to investigate.
+* '''std::unique_ptr''' - Match
+* '''std::vector''' - Match
