@@ -2,7 +2,7 @@ The libstdc++ pretty printers will be used to measure the status of this project
 
 Currently, either type summaries work or synthetic child providers work, but they do not work together. This is due to a bug in LLDB. The status information below assumes that this bug does not exist. A status of "Match" means that the behavior of the pretty printer in LLDB matches that in GDB. 
 
-* '''bitset''' - Match
+* '''std::bitset''' - Match
 * '''bitvec''' - Incorrect value displayed. Likely GALA issue.
 * '''deque''' - Match
 * '''list''' - Match
