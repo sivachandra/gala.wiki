@@ -1,9 +1,11 @@
-The libstdc++ pretty printers will be used to measure the status of this project (we might in future add support for other projects also to measure the completeness of this project). Below is a list of libstdc++ classes with which GALA has been tested. The status is not only a measure of GALA's completeness, but also an indication of bugs [to be fixed] in the LLDB Python/SB API.
+The libstdc++ pretty printers will be used to measure the status of this project (we might in future add support for other projects also to measure the completeness of this project). Below is a list of libstdc++ classes with which GALA has been tested. The status is not only a measure of GALA's completeness, but also an indication of bugs in the LLDB Python/SB API.
 
-Currently, either type summaries work or synthetic child providers work, but they do not work together. This is due to a bug in LLDB. The status information below assumes that this bug does not exist. A status of "Match" means that the behavior of the pretty printer in LLDB matches that in GDB. 
+Currently, either type summaries work or synthetic child providers work, but they do not work together. This is due to a bug in LLDB. The status information below assumes that this bug does not exist. Another problem currently is that GDB pretty printers do not work on results of expression evaluation. Only "frame var <varname>" works currently.
+
+A status of "Match" means that the behavior of the pretty printer in LLDB matches that in GDB. 
 
 * '''std::bitset''' - Match
-* '''std::bitvec''' - Incorrect value displayed. Likely GALA issue.
+* '''std::bitvec''' - Incorrect value displayed. Likely a GALA issue.
 * '''std::deque''' - Match
 * '''std::list''' - Match
 * '''std::map''' - Match
