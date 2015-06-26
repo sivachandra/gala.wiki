@@ -1,6 +1,6 @@
 The libstdc++ pretty printers will be used to measure the status of this project (we might in future add support for other projects also to measure the completeness of this project). Below is a list of libstdc++ classes with which GALA has been tested. The status is not only a measure of GALA's completeness, but also an indication of bugs in the LLDB Python/SB API.
 
-Currently, printing results of expressions (from the '''p''' command or the '''expr''' command) do not work. However, printing values using '''frame variable''' command works for the following data structures.
+Currently, printing results of expressions (from the '''p''' command or the '''expr''' command) do not work. However, printing values using '''"frame variable"''' command works for the following data structures.
 
 A status of "Match" means that the behavior of the pretty printer in LLDB matches that in GDB. 
 
