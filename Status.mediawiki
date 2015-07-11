@@ -14,3 +14,8 @@ The libstdc++ pretty printers will be used to measure the status of this project
 * '''std::tuple''' - Display some of the tuple elements wrongly. Have to investigate.
 * '''std::unique_ptr''' - Match
 * '''std::vector''' - Match
+* '''std::unordered_map''' - Match
+* '''std::unordered_multimap''' - Match
+* '''std::unordered_set''' - Match
+* '''std::unordered_multiset''' - Match
+* '''std::forward_list''' - Match
