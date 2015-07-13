@@ -1,0 +1,7 @@
+## Download ##
+
+At this point, GALA does not have any releases. The only way to download it is to clone the GALA git repo as follows:
+
+    git clone https://github.com/sivachandra/gala.git
+
+In the rest of this page, we will call the full path to the GALA git repo as <code><path_to_gala></code>.
