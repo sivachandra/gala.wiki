@@ -5,3 +5,18 @@ At this point, GALA does not have any releases. The only way to download it is t
     git clone https://github.com/sivachandra/gala.git
 
 In the rest of this page, we will call the full path to the GALA git repo on your disk as <code><path_to_gala></code>.
+
+== Install ==
+
+Again, there is no real installation step for GALA. Since GALA is an adapter which provides a Python package named <code>gdb</code> in LLDB Python, an easy way to ''install'' it such that one can import the <code>gdb</code> package using <code>import gdb</code> in LLDB Python scripts it to add the following lines to your <code>.lldbinit</code> file:
+
+    script import sys
+    script import sys.path.append(<path_to_gala>)
+
+With this, the package <code>gdb</code> in LLDB scripts is as simple as adding the following import statement in your LLDB script:
+
+    import gdb
+
+Since this package is imported by default in GDB, to mirror it, you can optionally add the following line to your <code>.lldbinit</code> file:
+
+    script import gdb
