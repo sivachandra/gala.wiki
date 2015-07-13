@@ -1,4 +1,4 @@
-## Download ##
+== Download ==
 
 At this point, GALA does not have any releases. The only way to download it is to clone the GALA git repo as follows:
 
