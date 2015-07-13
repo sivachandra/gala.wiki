@@ -24,4 +24,4 @@ Since this package is imported by default in GDB, to mirror it, you can optional
 
 == GDB Pretty Printers in LLDB ==
 
-With GALA installed as laid out above, GDB pretty-printers should work in LLDB as is. If you have noticed, we are in a way importing the module <code>gdb.printing</code> by default (because we have added the <code>import</code> statement right in the <code>.lldbinit</code> file. This is required because LLDB requires that the contents of this module be visible globally and not just within a script which uses the module.
+With GALA installed as laid out above, GDB pretty-printers should work in LLDB as is. If you have noticed, we are in a way importing the module <code>gdb.printing</code> by default (because we have added the <code>import</code> statement right in the <code>.lldbinit</code> file). This is required because LLDB requires that the contents of this module be visible globally and not just within a script which uses the module.
