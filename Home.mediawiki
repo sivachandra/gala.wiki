@@ -1,2 +1,2 @@
-* [[Using GALA]] - A page describing how to *install* and use GALA in LLDB.
+* [[Using GALA]] - A page describing how to ''install'' and use GALA in LLDB.
 * [[Status]] - Page listing the current status of the project.
