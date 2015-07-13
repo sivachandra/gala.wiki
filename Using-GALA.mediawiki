@@ -12,7 +12,7 @@ Again, there is no real installation step for GALA. Since GALA is an adapter whi
 
     script import sys
     script import sys.path.append(<path_to_gala>)
-    script import gdb.printing # The reason why this is required is explained below
+    script import gdb.printing # See below for why this is required
 
 With this, using the package <code>gdb</code> in LLDB scripts is as simple as adding the following import statement in your LLDB script:
 
