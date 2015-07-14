@@ -1,3 +1,7 @@
 == What is GALA? ==
 
-GALA is an adapter package which makes [https://sourceware.org/gdb/current/onlinedocs/gdb/Python.html GDB Python API] available in LLDB Python scripts. The word GALA is an acronym for '''G'''DB '''A'''PI over '''L'''LDB API.
+GALA is an adapter package which makes [https://sourceware.org/gdb/current/onlinedocs/gdb/Python.html GDB Python API] available in LLDB Python scripts. The word GALA is an acronym for '''G'''DB '''A'''PI over '''L'''LDB '''A'''PI.
+
+The [https://sourceware.org/gdb/current/onlinedocs/gdb/Python.html GDB Python API] is provided via a package named <code>gdb</code>. GALA is a complete re-implementation of this API over the [http://lldb.llvm.org/python-reference.html LLDB Python API]. This enables one to use GDB Python scripts as in LLDB.
+
+== GDB Pretty Printers ==
