@@ -16,6 +16,6 @@ The libstdc++ pretty printers will be used to measure the status of this project
 * '''<code>std::vector</code>''' - Match
 * '''<code>std::unordered_map</code>''' - Match
 * '''<code>std::unordered_multimap</code>''' - Match
-* '''<code>std::unordered_set''' - Match
-* '''<code>std::unordered_multiset''' - Match
+* '''<code>std::unordered_set</code>''' - Match
+* '''<code>std::unordered_multiset</code>''' - Match
 * '''<code>std::forward_list</code>''' - Match
