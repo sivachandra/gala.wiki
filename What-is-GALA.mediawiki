@@ -4,4 +4,4 @@ The [https://sourceware.org/gdb/current/onlinedocs/gdb/Python.html GDB Python AP
 
 == GDB Pretty Printers ==
 
-GALA is being developed with the main of making [https://sourceware.org/gdb/current/onlinedocs/gdb/Pretty-Printing.html GDB pretty-printers] work as [http://lldb.llvm.org/varformats.html LLDB data-formatters] ''automagically''. After installing GALA (see [[Using GALA]]), GDB pretty-printers will work as data-formatters in LLDB without any changes.
+GALA is being developed with the main aim of making [https://sourceware.org/gdb/current/onlinedocs/gdb/Pretty-Printing.html GDB pretty-printers] work as [http://lldb.llvm.org/varformats.html LLDB data-formatters] ''automagically''. After installing GALA (see [[Using GALA]]), GDB pretty-printers will work as data-formatters in LLDB without any changes.
