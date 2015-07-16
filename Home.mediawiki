@@ -1,3 +1,7 @@
+This is GALA wiki home page. Learn about GALA using the links below.
+
+---
 * [[What is GALA]] - A page describing what GALA is and what its aims is.
 * [[Using GALA]] - A page describing how to ''download'', ''install'' and use GALA in LLDB.
 * [[Status]] - Page listing the current status of the project.
+* [https://github.com/sivachandra/gala GALA Project Page] - GALA github project page.
