@@ -10,8 +10,8 @@ A status of "Match" means that the behavior of the pretty printer in LLDB (built
 * '''<code>std::queue</code>''' - Match
 * '''<code>std::set</code>''' - Match
 * '''<code>std::stack</code>''' - Match
-* '''<code>std::string</code>''' - Match
-* '''<code>std::tuple</code>''' - Displays some of the tuple elements wrongly. Have to investigate.
+* '''<code>std::string</code>''' - Match. However, LLDB prints a trailing <code>{}</code> for types with zero synthetic children.
+* '''<code>std::tuple</code>''' - Match. However, an error message is also displayed. This is due to an LLDB bug due to which the std::tuple class members and base classes are read wrongly (from DWARF) by LLDB.
 * '''<code>std::unique_ptr</code>''' - Match
 * '''<code>std::vector</code>''' - Match
 * '''<code>std::unordered_map</code>''' - Match
